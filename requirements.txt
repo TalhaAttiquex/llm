@@ -1,0 +1,5 @@
+faster-whisper>=1.1.0
+pyttsx3>=2.90
+sounddevice>=0.5.0
+hachoir>=3.3.0
+pypdf>=5.0.0
